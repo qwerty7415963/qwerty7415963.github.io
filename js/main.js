@@ -8,7 +8,6 @@
       pdf: "Download PDF",
       themeToLight: "Switch to light theme",
       themeToDark: "Switch to dark theme",
-      photoAlt: "Portrait of Bùi Tấn Sang",
 
       profile: "Profile",
       summary:
@@ -79,7 +78,6 @@
       pdf: "Tải PDF",
       themeToLight: "Chuyển sang giao diện sáng",
       themeToDark: "Chuyển sang giao diện tối",
-      photoAlt: "Ảnh chân dung Bùi Tấn Sang",
 
       profile: "Hồ sơ",
       summary:

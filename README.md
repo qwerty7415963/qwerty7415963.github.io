@@ -42,7 +42,6 @@ Nếu dùng repo tên khác (vd `cv`), URL thành `https://qwerty7415963.github.
 ## Tùy chỉnh
 
 - **Nội dung**: sửa text tiếng Anh trực tiếp trong `index.html`, bản tiếng Việt trong `js/main.js` (object `I18N.vi`). Key nào xuất hiện ở `data-i18n` trong HTML thì phải có ở cả 2 ngôn ngữ.
-- **Ảnh đại diện**: thay `assets/avatar.jpg` (giữ tỉ lệ ~259×406 là đẹp nhất).
 - **Màu sắc**: sửa CSS variables ở đầu `css/style.css` (block `[data-theme="dark"]` / `[data-theme="light"]`).
 - **Tải PDF**: bấm "Download PDF" → hộp thoại in của trình duyệt → Save as PDF (khổ A4 đã tối ưu, 2 trang).
 
