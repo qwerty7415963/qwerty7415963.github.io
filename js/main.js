@@ -11,10 +11,9 @@
 
       profile: "Profile",
       summary:
-        "Frontend developer with 4+ years building web and mobile products in React Native, React and TypeScript. Shipped POS, store-management tools, consumer apps and real-time chat — and for the past two years has worked inside a crypto trading community, helping drive group volume past $200M a month. Currently building HyperScan AI, a crypto trading analytics tool.",
+        "Frontend developer with 2+ years building web and mobile products in React Native, React and TypeScript. Shipped POS, store-management tools, consumer apps and real-time chat — and has worked inside a crypto trading community, helping drive group volume past $200M a month. Currently building HyperScan AI, a crypto trading analytics tool.",
       glance: "At a glance",
       statYears: "Years experience",
-      statApps: "Apps shipped",
       statVol: "Peak volume / month",
       skills: "Skills",
       skMobile: "Mobile",
@@ -23,7 +22,7 @@
       contact: "Contact",
       experience: "Experience",
 
-      tick4: "4+ yrs experience",
+      tick4: "2+ yrs experience",
       tick5: "8 apps shipped",
       tick6: "$200M+ peak monthly volume ▲",
 
@@ -81,10 +80,9 @@
 
       profile: "Hồ sơ",
       summary:
-        "Lập trình viên Frontend với hơn 4 năm phát triển web và mobile bằng React Native, React và TypeScript. Đã ship POS, công cụ quản lý cửa hàng, ứng dụng tiêu dùng và chat realtime; hơn 2 năm qua làm việc trong cộng đồng giao dịch crypto, góp phần đưa khối lượng giao dịch của nhóm vượt $200M/tháng. Hiện đang phát triển HyperScan AI, công cụ phân tích giao dịch crypto.",
+        "Lập trình viên Frontend với hơn 2 năm phát triển web và mobile bằng React Native, React và TypeScript. Đã ship POS, công cụ quản lý cửa hàng, ứng dụng tiêu dùng và chat realtime; làm việc trong cộng đồng giao dịch crypto, góp phần đưa khối lượng giao dịch của nhóm vượt $200M/tháng. Hiện đang phát triển HyperScan AI, công cụ phân tích giao dịch crypto.",
       glance: "Số liệu",
       statYears: "Năm kinh nghiệm",
-      statApps: "Ứng dụng đã ship",
       statVol: "KL đỉnh / tháng",
       skills: "Kỹ năng",
       skMobile: "Di động",
@@ -93,7 +91,7 @@
       contact: "Liên hệ",
       experience: "Kinh nghiệm",
 
-      tick4: "4+ năm kinh nghiệm",
+      tick4: "2+ năm kinh nghiệm",
       tick5: "8 ứng dụng đã ship",
       tick6: "$200M+ KL đỉnh mỗi tháng ▲",
 
