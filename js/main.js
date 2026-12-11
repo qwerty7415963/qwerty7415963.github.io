@@ -12,7 +12,7 @@
 
       profile: "Profile",
       summary:
-        "Frontend developer with 4+ years building web and mobile products in React Native, React and TypeScript. Shipped POS, store-management tools, consumer apps and real-time chat — then spent two years inside a crypto trading community, helping drive group volume past $200M a month. Currently building HyperScan AI, a crypto trading analytics tool.",
+        "Frontend developer with 4+ years building web and mobile products in React Native, React and TypeScript. Shipped POS, store-management tools, consumer apps and real-time chat — and for the past two years has worked inside a crypto trading community, helping drive group volume past $200M a month. Currently building HyperScan AI, a crypto trading analytics tool.",
       glance: "At a glance",
       statYears: "Years experience",
       statApps: "Apps shipped",
@@ -35,6 +35,7 @@
       hs3: "Read-only by design: no order placement, no custody of funds or keys.",
 
       tcvnRole: "Crypto trading community",
+      tcvnDates: "SEP 2023 — PRESENT",
       kpiLabel: "Key achievement — Bybit volume",
       perMonth: "/month",
       kpiNote:
@@ -82,7 +83,7 @@
 
       profile: "Hồ sơ",
       summary:
-        "Lập trình viên Frontend với hơn 4 năm phát triển web và mobile bằng React Native, React và TypeScript. Đã ship POS, công cụ quản lý cửa hàng, ứng dụng tiêu dùng và chat realtime; sau đó 2 năm vận hành cộng đồng giao dịch crypto, góp phần đưa khối lượng giao dịch của nhóm vượt $200M/tháng. Hiện đang phát triển HyperScan AI, công cụ phân tích giao dịch crypto.",
+        "Lập trình viên Frontend với hơn 4 năm phát triển web và mobile bằng React Native, React và TypeScript. Đã ship POS, công cụ quản lý cửa hàng, ứng dụng tiêu dùng và chat realtime; hơn 2 năm qua làm việc trong cộng đồng giao dịch crypto, góp phần đưa khối lượng giao dịch của nhóm vượt $200M/tháng. Hiện đang phát triển HyperScan AI, công cụ phân tích giao dịch crypto.",
       glance: "Số liệu",
       statYears: "Năm kinh nghiệm",
       statApps: "Ứng dụng đã ship",
@@ -105,6 +106,7 @@
       hs3: "Chỉ đọc dữ liệu: không đặt lệnh, không giữ tiền hay key.",
 
       tcvnRole: "Cộng đồng giao dịch crypto",
+      tcvnDates: "SEP 2023 — HIỆN TẠI",
       kpiLabel: "Thành tựu chính — khối lượng Bybit",
       perMonth: "/tháng",
       kpiNote:
